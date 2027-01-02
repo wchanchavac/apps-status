@@ -1,7 +1,7 @@
 url: https://invoices-api.vercel.app/.well-known/apollo/server-health
 status: up
 code: 200
-responseTime: 1945
-lastUpdated: 2027-01-01T03:30:47.122Z
+responseTime: 2075
+lastUpdated: 2027-01-02T03:04:04.264Z
 startTime: 2022-07-06T23:50:13.000Z
 generator: Upptime <https://github.com/upptime/upptime>
